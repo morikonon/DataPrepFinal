@@ -1,7 +1,7 @@
 # Stepik Course Catalogue: from Website to Database
 
 Final project, Data Collection & Preparation, KBTU.
-Authors: Mukhamedali Daniyaruly, Alikhan Tursynkhan.
+Author: Mukhamedali Daniyaruly (23B031269).
 
 A daily Apache Airflow pipeline scrapes the Stepik online-course catalogue with Selenium, cleans the cards with
 pandas and stores one snapshot per day in SQLite.
